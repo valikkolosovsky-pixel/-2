@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Липимо Самі — Майстерня смаку</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+               
+            </div>
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#">Головна</a></li>
+                <li><a href="#">Меню</a></li>
+                <li><a href="#">Про нас</a></li>
+                <li><a href="#">Контакти</a></li>
+            </ul>
+        </nav>
+        
+        <div class="hero-banner">
+            <img src="img/banner.png" alt="Ласкаво просимо до майстерні смаку">
+        </div>
+    </header>
+
+    <main>
+        <section class="menu-title-section">
+            <div class="menu-title-container">
+                <img src="icons/icon1.png" alt="Іконка замовлення" class="order-icon">
+                <h1>Меню та Замовлення</h1>
+            </div>
+        </section>
+
+        <div class="menu-grid">
+            <div class="card">
+                <div class="card-content">
+                    <img src="img/v1.jpg" alt="Вареники" class="card-img">
+                    <div class="icon-overlay"><img src="icons/free-icon-vareniki-3754087.png"></div>
+                    <h3>Вареники з сиром</h3>
+                    <p>(З сиром та натуральним медом)</p>
+                    <button class="buy-btn">Додати в кошик</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <img src="img/v2.jpg" alt="Вареники" class="card-img">
+                    <div class="icon-overlay"><img src="icons/free-icon-vareniki-7450668.png"></div>
+                    <h3>Вареники з вишнею</h3>
+                    <p>(Вареники з вишнею та сметаною)</p>
+                    <button class="buy-btn">Додати в кошик</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <img src="img/v3.jpg" alt="Вареники" class="card-img">
+                    <div class="icon-overlay"><img src="icons/free-icon-vareniki-7450694.png"></div>
+                    <h3>Чорні вареники</h3>
+                    <p>(З м'ясом та чорнилом каракатиці)</p>
+                    <button class="buy-btn">Додати в кошик</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <img src="img/v4.jpg" alt="Вареники" class="card-img">
+                    <div class="icon-overlay"><img src="icons/free-icon-vareniki-3911637.png"></div>
+                    <h3>Вареники з картоплею</h3>
+                    <p>((З картоплею та шкварками))</p>
+                    <button class="buy-btn">Додати в кошик</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <img src="img/v5.png" alt="Вареники" class="card-img">
+                    <div class="icon-overlay"><img src="icons/free-icon-dumplings-6695979.png"></div>
+                    <h3>Вареники з грибами</h3>
+                    <p>(З лісовими грибами та цибулею)</p>
+                    <button class="buy-btn">Додати в кошик</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="about-section">
+            <div class="about-container">
+                <span class="badge">Про нас</span>
+                <div class="about-text">
+                    <p>Ми не просто <strong>«заклад харчування»</strong>. Ми — гастрономічна майстерня в самому серці міста, де час сповільнюється заради ідеального смаку.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-contacts">
+                <h3>Наші контакти:</h3>
+                <div class="contact-item">
+                    <img src="icons/telegram.png" alt="Telegram" class="social-icon">
+                    <span class="phone">+09765334768</span>
+                </div>
+                <div class="contact-item">
+                    <img src="icons/instagram.png" alt="Instagram" class="social-icon">
+                    <span class="insta">@instagramVarenici</span>
+                </div>
+            </div>
+
+            <div class="footer-form-container">
+                <h3>зворотний зв'язок</h3>
+                <form id="contact-form" class="feedback-form">
+                    <div class="form-row">
+                        <div class="input-wrapper">
+                            <label>Ваше ім'я:</label>
+                            <input type="text" name="name" required>
+                        </div>
+                        <div class="input-wrapper">
+                            <label>Ваша пошта:</label>
+                            <input type="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="textarea-wrapper">
+                        <label>Ваші повідомлення</label>
+                        <textarea name="message" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Відправити</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
